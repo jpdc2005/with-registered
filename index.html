@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="assets/style.css" />
+  <title>Registration Form</title>
+</head>
+<body>
+    <form id="registrationForm" action = "register.php" method = "POST">
+  <div class="form" >
+    <h1>FORM REGISTRATION</h1>
+    
+    <div class="form-group">
+        <label>First Name</label>
+        <input type="text" id="firstName" name="firstName" placeholder="Enter your first name" />
+        <span class="error-message"></span>
+    </div>
+
+    <div class="form-group">
+        <label>Middle Name</label>
+        <input type="text" id="middleName" name="middleName" placeholder="Enter your middle name" />
+    </div>
+
+    <div class="form-group">
+        <label>Last Name</label>
+        <input type="text" id="lastName" name="lastName" placeholder="Enter your last name" />
+        <span class="error-message"></span>
+    </div>
+
+    <div class="form-group">
+        <label>Batch</label>
+        <input type="text" id="batch" name="batch" placeholder="Enter your batch" />
+        <span class="error-message"></span>
+    </div>
+
+    <div class="form-group">
+        <label>Technology</label>
+        <select id="technology" name="technology">
+        <option value="" disabled selected>Select Technology</option>
+        <option value="Computer">Diploma in Computer Engineering</option>
+        <option value="Electrical">Diploma in Electrical Engineering</option>
+        <option value="Electronics">Diploma in Electronics Engineering</option>
+        <option value="Mechanical">Diploma in Mechanical Engineering</option>
+        </select>
+        <span class="error-message"></span>
+    </div>
+
+    <div class="form-group">
+        <label>ID Number</label>
+        <input type="text" id="idNumber" name="idNumber" placeholder="20XX-XX-XXX" />
+        <span class="error-message"></span>
+    </div>
+
+    <div class="form-group">
+        <label>Contact Number</label>
+        <input type="tel" id="contactNumber" name="contactNumber" placeholder="09XXXXXXXXX" />
+        <span class="error-message"></span>
+    </div>
+
+    <button id="submit" type="submit">Submit</button>
+    </form>
+  </div>
+
+    <!-- <script src="assets/script.js"></script> -->
+</body>
+</html>
