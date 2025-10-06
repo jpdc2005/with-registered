@@ -11,7 +11,6 @@
 
         <?php
         if ($_SERVER["REQUEST_METHOD"] == "POST") {
-            // Sanitize and assign values
             $firstName = htmlspecialchars($_POST['firstName'] ?? '');
             $middleName = htmlspecialchars($_POST['middleName'] ?? '');
             $lastName = htmlspecialchars($_POST['lastName'] ?? '');
@@ -20,7 +19,6 @@
             $idNumber = htmlspecialchars($_POST['idNumber'] ?? '');
             $contactNumber = htmlspecialchars($_POST['contactNumber'] ?? '');
 
-            // Display the data
             echo "<p><strong>First Name:</strong> $firstName</p>";
             echo "<p><strong>Middle Name:</strong> $middleName</p>";
             echo "<p><strong>Last Name:</strong> $lastName</p>";
@@ -35,3 +33,4 @@
     </div>
 </body>
 </html>
+
