@@ -4,19 +4,16 @@ document.getElementById("registrationForm").addEventListener("submit", function 
   const form = e.target;
   let hasError = false;
 
-  // Clear all previous error messages
   const errorMessages = form.querySelectorAll(".error-message");
   errorMessages.forEach((el) => (el.textContent = ""));
 
-  // Get form values
   const firstName = form.firstName.value.trim();
   const lastName = form.lastName.value.trim();
   const batch = form.batch.value.trim();
   const technology = form.technology.value;
   const idNumber = form.idNumber.value.trim();
   const contactNumber = form.contactNumber.value.trim();
-
-  // Validate fields
+  
   if (firstName === "") {
     showError("firstName", "First name is required.");
     hasError = true;
@@ -52,13 +49,11 @@ document.getElementById("registrationForm").addEventListener("submit", function 
   }
 
   if (!hasError) {
-    // If no errors, you can show a message or submit the form
     alert("Form submitted successfully!");
-    form.reset(); // Clear the form after submission
+    form.reset();
   }
 });
 
-// Function to show error under a field
 function showError(fieldId, message) {
   const field = document.getElementById(fieldId);
   const errorSpan = field.parentElement.querySelector(".error-message");
@@ -67,4 +62,5 @@ function showError(fieldId, message) {
     errorSpan.style.color = "red";
     errorSpan.style.fontSize = "13px";
   }
+
 }
